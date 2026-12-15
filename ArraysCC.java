@@ -1,4 +1,4 @@
-import java.util.*;
+import java.rmi.*;
 public class ArraysCC{
   public static int linearsearch(int numbers[], int key){
     for(int i=0; i< numbers.length;i++)
